@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook - تسجيل الدخول أو الاشتراك</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Helvetica, Arial, sans-serif;
+        }
+        
+        body {
+            background-color: #f0f2f5;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            flex-grow: 1;
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            width: 100%;
+        }
+        
+        .header h1 {
+            color: #1877f2;
+            font-size: 3.5rem;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 1.2rem;
+            color: #1c1e21;
+            margin-bottom: 30px;
+        }
+        
+        .login-box {
+            background-color: #fff;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, .1), 0 8px 16px rgba(0, 0, 0, .1);
+            padding: 20px;
+            width: 396px;
+            text-align: center;
+        }
+        
+        .login-box input {
+            width: 100%;
+            padding: 14px 16px;
+            margin-bottom: 12px;
+            border: 1px solid #dddfe2;
+            border-radius: 6px;
+            font-size: 17px;
+            color: #1d2129;
+        }
+        
+        .login-box input:focus {
+            outline: none;
+            border-color: #1877f2;
+            box-shadow: 0 0 0 2px #e7f3ff;
+        }
+        
+        .login-btn {
+            background-color: #1877f2;
+            border: none;
+            border-radius: 6px;
+            font-size: 20px;
+            line-height: 48px;
+            padding: 0 16px;
+            width: 100%;
+            color: #fff;
+            font-weight: bold;
+            cursor: pointer;
+            margin-bottom: 16px;
+        }
+        
+        .login-btn:hover {
+            background-color: #166fe5;
+        }
+        
+        .forgot-password {
+            color: #1877f2;
+            font-size: 14px;
+            text-decoration: none;
+            margin-bottom: 20px;
+            display: block;
+        }
+        
+        .forgot-password:hover {
+            text-decoration: underline;
+        }
+        
+        .divider {
+            align-items: center;
+            border-bottom: 1px solid #dadde1;
+            display: flex;
+            margin: 20px 16px;
+            text-align: center;
+        }
+        
+        .create-account-btn {
+            background-color: #42b72a;
+            border: none;
+            border-radius: 6px;
+            font-size: 17px;
+            line-height: 48px;
+            padding: 0 16px;
+            color: #fff;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        
+        .create-account-btn:hover {
+            background-color: #36a420;
+        }
+        
+        .language-selector {
+            margin-top: 20px;
+            text-align: center;
+            color: #737373;
+            font-size: 14px;
+        }
+        
+        .language-selector select {
+            margin: 0 5px;
+            padding: 5px;
+            border: 1px solid #dddfe2;
+            border-radius: 4px;
+        }
+        
+        .footer {
+            background-color: #fff;
+            padding: 20px 0;
+            text-align: center;
+            margin-top: 40px;
+            border-top: 1px solid #dddfe2;
+            width: 100%;
+        }
+        
+        .footer-links {
+            max-width: 980px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            font-size: 12px;
+            color: #8a8d91;
+        }
+        
+        .footer-links a {
+            color: #8a8d91;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+        
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+        
+        .copyright {
+            margin-top: 20px;
+            font-size: 11px;
+            color: #8a8d91;
+        }
+        
+        @media (max-width: 900px) {
+            .container {
+                flex-direction: column;
+            }
+            
+            .header {
+                text-align: center;
+            }
+            
+            .login-box {
+                width: 100%;
+                max-width: 400px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>facebook</h1>
+            <p>يساعدك Facebook على التواصل مع الأشخاص<br>ومشاركة ما تريد معهم.</p>
+        </div>
+        
+        <div class="login-box">
+            <input type="text" placeholder="البريد الإلكتروني أو رقم الهاتف">
+            <input type="password" placeholder="كلمة المرور">
+            <button class="login-btn">تسجيل الدخول</button>
+            <a href="#" class="forgot-password">هل نسيت كلمة السر؟</a>
+            <div class="divider"></div>
+            <button class="create-account-btn">إنشاء حساب جديد</button>
+        </div>
+        
+        <div class="language-selector">
+            <select>
+                <option>العربية</option>
+                <option>English (US)</option>
+                <option>Français (France)</option>
+                <option>Español</option>
+                <option>Deutsch</option>
+            </select>
+        </div>
+    </div>
+    
+    <div class="footer">
+        <div class="footer-links">
+            <a href="#">العربية</a>
+            <a href="#">English (US)</a>
+            <a href="#">Français (France)</a>
+            <a href="#">Español</a>
+            <a href="#">Deutsch</a>
+            <a href="#">Italiano</a>
+            <a href="#">Português (Brasil)</a>
+            <a href="#">हिन्दी</a>
+            <a href="#">中文(简体)</a>
+            <a href="#">日本語</a>
+            <a href="#">+</a>
+        </div>
+        
+        <div class="footer-links">
+            <a href="#">التسجيل</a>
+            <a href="#">تسجيل الدخول</a>
+            <a href="#">Messenger</a>
+            <a href="#">Facebook Lite</a>
+            <a href="#">Watch</a>
+            <a href="#">الأماكن</a>
+            <a href="#">الألعاب</a>
+            <a href="#">Marketplace</a>
+            <a href="#">Meta Pay</a>
+            <a href="#">Oculus</a>
+            <a href="#">Portal</a>
+            <a href="#">Instagram</a>
+            <a href="#">Bulletin</a>
+            <a href="#">المحلية</a>
+            <a href="#"> حملات التبرّع</a>
+            <a href="#">الخدمات</a>
+            <a href="#">مركز معلومات التصويت</a>
+            <a href="#">مجموعات</a>
+            <a href="#">حول</a>
+            <a href="#">إنشاء إعلان</a>
+            <a href="#">إنشاء صفحة</a>
+            <a href="#">المطوّرون</a>
+            <a href="#">الوظائف</a>
+            <a href="#">الخصوصية</a>
+            <a href="#">ملفات تعريف الارتباط</a>
+            <a href="#">اختيارات متعلقة بالإعلانات</a>
+            <a href="#">الشروط</a>
+            <a href="#">مساعدة</a>
+            <a href="#">تحميل جهات الاتصال وغير الاشتراك</a>
+        </div>
+        
+        <div class="copyright">
+            Meta © 2023
+        </div>
+    </div>
+</body>
+</html>
